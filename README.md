@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sama Samer Bandy
 
-🎓 Business Intelligence student at GIU (3rd Year)
+🎓 Business Informatics student at GIU (3rd Year)
 📊 Aspiring Data Analyst / Data Scientist
 📍 Egypt
 
